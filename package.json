@@ -90,6 +90,7 @@
     "lodash": "4.18.1",
     "postcss": "$postcss",
     "ws": "8.23.0",
-    "vite": "7.3.8"
+    "vite": "7.3.8",
+    "cross-spawn": "7.1.0"
   }
 }
